@@ -739,13 +739,24 @@ With futher increase of $v_"DS"$,
 the pinch-off point moves slowly towards the source,
 effectively reducing the channel length from $L$ to $L - Delta L$.
 
-#figure(image("assets/image-9.png", width: 80%))
+#figure(image("assets/image-9.png", width: 60%))
 
 $
   i_"D" & = 1/2 mu_n C_"ox" W / (L - Delta L) v_"OV"^2 \
         & approx 1/2 mu_n C_"ox" W / L v_"OV"^2 (1 + lambda v_"DS")
-          = 1/2 k_n v_"OV"^2 (1 + lambda v_"DS") \
+          = 1/2 k_n v_"OV"^2 (1 + lambda v_"DS")
 $
 where $lambda$ is the channel length modulation parameter,
 and $lambda v_"DS"= Delta L slash L << 1$.
 
+*Output resistance*
+
+$
+  r_"O" = (partial v_"DS") / (partial i_"D")
+  approx 1 / (lambda i_"D")
+  approx 1 / (lambda I_"D")
+$
+where $I_"D"$ is the dc drain current:
+$I_"D" = 1/2 k_n V_"OV"^2$.
+
+#figure(image("assets/image-10.png", width: 50%))
