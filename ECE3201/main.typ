@@ -752,7 +752,7 @@ and $lambda v_"DS"= Delta L slash L << 1$.
 *Output resistance*
 
 $
-  r_"O" = (partial v_"DS") / (partial i_"D")
+  r_"o" = (partial v_"DS") / (partial i_"D")
   approx 1 / (lambda i_"D")
   approx 1 / (lambda I_"D")
 $
@@ -760,3 +760,19 @@ where $I_"D"$ is the dc drain current:
 $I_"D" = 1/2 k_n V_"OV"^2$.
 
 #figure(image("assets/image-10.png", width: 50%))
+
+== Small-Signal Models
+
+The drain current:
+$ i_"D" = I_"D" + i_"d" $
+where $I_"D"$ is the dc component (constant w.r.t. time) and $i_"d"$ is the small-signal component.
+Using the superposition principle, we can analyze the two components separately,
+and when dealing with $i_"d"$, we can replace the MOSFET with a small-signal model (a linearized model).
+
+=== T-Model
+
+
+
+
+=== Pi-Model
+
